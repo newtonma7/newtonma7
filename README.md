@@ -2,7 +2,7 @@
 ### about me
 - junior dev trying to become a 10x dev
 - cs & math student at Virginia Tech 
-- interested in full-stack, and agentic ai + applied ml
+- interested in full-stack, and applie ai + ml
 
 reach out if you'd like to chat,
 - <a href="mailto:newtonma7@gmail.com">**email**</a>
